@@ -6,3 +6,9 @@
 * [Documento Analisis de Capacidad Entrega 2](https://github.com/jandres0322/MISW4203-Desarrollo-Nube-SSJL/files/13204893/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch1.pdf)
 
 * [Documento Plan de Pruebas Entrega 2](https://uniandes-my.sharepoint.com/:b:/g/personal/c_wilchesv_uniandes_edu_co/EY6tC5RBjpROmcrqyZWRfNsBq8HfLpilDOfM3IrrNuz-mA?e=eFG7Op)
+
+* [Vídeo entrega 3](https://www.canva.com/design/DAF0Ajg5poE/9cuEEY47dXsGSqiwzXYc9w/view?utm_content=DAF0Ajg5poE&utm_campaign=designshare&utm_medium=link&utm_source=editor)
+* [Documento de arquitectura entrega 3](https://uniandes-my.sharepoint.com/:b:/g/personal/c_wilchesv_uniandes_edu_co/EYbkFbBjW8FLpBuSDo1y38sBAXlXIuEnTDnEtFubTT-ldQ?e=cbcPnD)
+* [Documento Analisis de Capacidad Entrega 2](https://github.com/jandres0322/MISW4203-Desarrollo-Nube-SSJL/files/13204893/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch1.pdf)
+
+* [Documento Plan de Pruebas Entrega 3](https://uniandes-my.sharepoint.com/:b:/g/personal/c_wilchesv_uniandes_edu_co/EY6tC5RBjpROmcrqyZWRfNsBq8HfLpilDOfM3IrrNuz-mA?e=eFG7Op)
