@@ -18,7 +18,7 @@
 * [Documento Plan de Pruebas Entrega 3](https://uniandes-my.sharepoint.com/:b:/g/personal/c_wilchesv_uniandes_edu_co/EY6tC5RBjpROmcrqyZWRfNsBq8HfLpilDOfM3IrrNuz-mA?e=eFG7Op)
 ***
 * [Vídeo entrega 4](https://www.canva.com/design/DAF0qLWVog8/fFmBUqX4ibKh6pc2V8m6QA/watch?utm_content=DAF0qLWVog8&utm_campaign=designshare&utm_medium=link&utm_source=editor)
-* [Documento de arquitectura entrega 3](https://github.com/jandres0322/MISW4203-Desarrollo-Nube-SSJL/files/13333318/Documento.de.arquitectura.pdf)
+* [Documento de arquitectura entrega 3](https://uniandes-my.sharepoint.com/:w:/g/personal/c_wilchesv_uniandes_edu_co/ER738nG8rqBLoxHnVSv1Ap8B47dkXCfdVNEputA-UcPQYQ?e=9uhKcO)
 
 * [Documento Analisis de Capacidad Entrega 2](https://github.com/jandres0322/MISW4203-Desarrollo-Nube-SSJL/files/13357578/Sistema.de.Conversion.Cloud.-.Escalabilidad.en.la.Capa.Web.pdf)
 
