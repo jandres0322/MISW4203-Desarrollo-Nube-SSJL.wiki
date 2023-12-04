@@ -21,3 +21,9 @@
 * [Documento de arquitectura entrega 4](https://github.com/jandres0322/MISW4203-Desarrollo-Nube-SSJL/files/13430021/Documento.de.arquitectura.1.pdf)
 
 * [Documento Analisis de Capacidad Entrega 4](https://github.com/jandres0322/MISW4203-Desarrollo-Nube-SSJL/files/13430010/Sistema.de.Conversion.Cloud.-.Escalabilidad.en.la.Capa.Web.1.pdf)
+
+***
+* [Vídeo entrega 5](https://www.canva.com/design/DAF0qLWVog8/fFmBUqX4ibKh6pc2V8m6QA/watch?utm_content=DAF0qLWVog8&utm_campaign=designshare&utm_medium=link&utm_source=editor)
+* [Documento de arquitectura entrega 4](https://github.com/jandres0322/MISW4203-Desarrollo-Nube-SSJL/files/13430021/Documento.de.arquitectura.1.pdf)
+
+* [Documento Analisis de Capacidad Entrega 4](https://github.com/jandres0322/MISW4203-Desarrollo-Nube-SSJL/files/13430010/Sistema.de.Conversion.Cloud.-.Escalabilidad.en.la.Capa.Web.1.pdf)
